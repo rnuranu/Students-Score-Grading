@@ -1,0 +1,31 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+~$*
+
+# Student data, Excel spreadsheets & backups
+*.xlsx
+*.xls
+*.csv
+erapor/
+X/
+XI/
+BACKUP_*/
+
+# SQLite databases
+webapp/data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Dependencies, build artifacts & logs
+node_modules/
+webapp/node_modules/
+webapp/dist/
+*.log
+.env
+.env.*
